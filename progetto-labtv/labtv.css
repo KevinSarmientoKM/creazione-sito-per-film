@@ -1,0 +1,251 @@
+*{
+    margin: 0;
+}
+
+body{
+    background: url(immagini/sfondo-blue.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 100%;
+}
+
+#principale{ /*header*/
+    width: 100%;
+    height: 100px;
+    top: 0;
+    position: fixed;
+    background-color: rgba(1, 7, 126, 0.663);
+    z-index: 1;
+} 
+
+#principale > img{ /*immagine logo*/
+    width: 20%;
+    height: 100%;
+    float: left;
+}
+
+nav ul{ /*menu*/
+    list-style: none;
+    display: inline-block;
+    width: 75%;
+    margin: 0 auto;
+    padding: 0;
+}
+nav ul ul{ /*voci sotto menu*/
+    position: absolute;
+    display:none;
+    top: 100%;
+    left: 0;
+    z-index: 2;
+    
+}
+nav ul li:hover {
+    background-color: rgba(0, 0, 0, 0.821);
+    color: white;
+    border: 2px solid white;
+}
+nav ul li{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    float: left;
+    width: calc(85% / 3);
+    padding: 10px;
+    margin: 35px 10px 10px 10px;
+    text-align: center;
+    position: relative;
+    top: 0;
+    border-radius: 10px;
+}
+nav ul li:hover ul{
+    display: block;
+    transition: 1s;
+}
+
+nav  ul li li {
+    position: relative ;
+    float:none;
+    width: 100%;
+    border: rgb(255, 255, 255) 1px solid;
+    margin: 0;
+    width: 125%;
+    left: 0;
+}
+nav ul li a{ /*voci menu*/
+    text-decoration: none;
+    color: rgb(251, 251, 251);
+    font-weight: bold;
+    font-size: 1.2em;
+    display: block;
+    padding: 5px;
+    box-sizing: border-box;
+} 
+nav ul li a:hover{ /*effetto mouseover sulle voci menu*/
+    cursor: pointer; 
+}
+
+nav ul ul li a{  /*voci sotto il menu home /catalogo*/
+    position:relative;
+    display: block;
+    text-transform: bold;
+    text-align: center;
+    font-size: 1.2em;
+    color: rgb(255, 255, 255);
+    padding: 5px;
+    
+}
+/*slider dei film -serie-anime*/
+#slider{
+    max-width: 2000px;
+    height: 520px;
+    margin-top: 100px;
+    overflow: hidden; 
+    position: relative;
+}
+#slider .immagine{/*per mettere tutte le div insieme */
+    height: 100%;
+    width: 100%;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position:top center;
+    left: 100%;
+    position: absolute;
+    
+}
+#slider .visibile{/*per metterlo al primo posto*/
+    left: 0;
+    transition: 1s;
+}
+#slider .moveLeft{
+left: -100%;
+transition: 1s;
+}
+/*immagini slider*/
+#slider .matrix{
+    background-image: url(immagini/matrix-slider.jpg);
+    
+}
+
+#slider .casadepapel{
+    background-image: url(immagini/casa-di-carta-slider.webp);
+}
+
+#slider .onepiece{
+    background-image: url(immagini/one-piece-slider.jpg);
+}
+
+#slider .lalaland{
+    background-image: url(immagini/la-la-land-slider.jpg);
+}
+
+#slider .squidgame{
+    background-image: url(immagini/squid-game-slider.jpg);
+}
+
+#slider .attackontitan{
+    background-image: url(immagini/attack-on-titan-slider.webp);
+    
+}
+
+h2{ /*titolo della sezione tv-serie-anime*/
+    width: 100%;
+    padding: 0;
+    color: white;
+    margin-top: 20px;
+}
+h2 > img{ /*logo accanto il titolo*/
+    width: 40px;
+    height: 40px;
+}
+
+.movie-list-container {
+    padding: 0 20px;
+}
+
+.movie-list-wrapper {
+    position: relative;
+    overflow: hidden;
+}
+
+.movie-list {
+    display: flex;
+    align-items: center;
+    height: 300px;
+    transform: translateX(0);
+    transition: all 1s ease-in-out;
+}
+
+.movie-list-item {
+    margin-right: 30px;
+    position: relative;
+}
+
+.movie-list-item:hover .movie-list-item-img {
+    transform: scale(1.2);
+    margin: 0 30px;
+    opacity: 0.5;
+}
+
+.movie-list-item:hover .movie-list-item-title,
+.movie-list-item:hover .movie-list-item-desc,
+.movie-list-item:hover .movie-list-item-button {
+    opacity: 1;
+}
+
+.movie-list-item-img { /*immagini dei film/serie*/
+    transition: all 1s ease-in-out;
+    width: 380px;
+    height: 280px;
+    background-size: contain;
+    border-radius: 20px;
+}
+.movie-list-item-title { /*titolo*/
+    background-color: #b0b4b5c8;
+    padding: 0 ;
+    font-size: 28px;
+    font-weight: bold;
+    position: absolute;
+    top: 0;
+    left: 50px;
+    opacity: 0;
+    transition: 1s all ease-in-out;
+    color: aliceblue;
+    border-radius: 10px;
+}
+.movie-list-item-desc { /*sinossi*/
+    background-color: #b0b4b5c8;
+    padding: 10px;
+    font-size: 14px;
+    position: absolute;
+    top: 55px;
+    left: 50px;
+    width: 300px;
+    opacity: 0;
+    transition: 1s all ease-in-out;
+    color: aliceblue;
+    border-radius: 10px;
+}
+.movie-list-item-button { /*button watch*/
+    padding: 10px;
+    background-color: #f2ff00;
+    color: rgb(0, 0, 0);
+    border-radius: 10px;
+    outline: none;
+    border: none;
+    cursor: pointer;
+    position: absolute;
+    bottom: 20px;
+    left: 50px;
+    opacity: 0;
+    transition: 1s all ease-in-out;
+    font-weight:bold;
+}
+.arrow { /*freccia*/
+    font-size: 120px;
+    position: absolute;
+    top: 90px;
+    right: 0;
+    color: lightgray;
+    opacity: 0.5;
+    cursor: pointer;
+}
+

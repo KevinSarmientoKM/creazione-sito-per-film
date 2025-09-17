@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<!--POPUP LOGIN-->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="login.css">
+    <script src="login-labtv.js" defer></script>
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <title>Login</title>
+</head>
+<body>
+    <header id="principale">
+        <img src="immagini/logo-tipo.png" alt="logo-labtv-principale">
+          <!--menu-->
+        <nav>
+        <ul>
+        <li><a href="labtv.html" target="_self">Catalogo</a></li>
+            <li><a href="#">Contatti</a></li>
+            <li><a href="#">Login</a></li>
+        </ul>
+    </nav>
+    </header>
+
+<!--ZONA LOGIN-->
+    <div class="wrapper">
+        <!--simbolo di X-->
+        <span class="icon-close">
+            <ion-icon name="close"></ion-icon>
+        </span>
+
+        <div class="form-box login">
+            <h2>Login</h2>
+            <form action="" method="post">
+
+                <div class="input-box">
+                <span class="icon">
+                    <ion-icon name="mail"></ion-icon><!--immagine lettera-->
+                </span>
+                <input type="email"  id="mail">
+                <label for="email">Email</label>
+                <span class="errore"></span>
+                </div> <!--input-box-->
+                <div class="input-box">
+                    <span class="icon">
+                        <ion-icon name="lock-closed"></ion-icon> <!--immagine lucchetto-->
+                    </span>
+                    <input type="password"  id="pass">
+                    <label for="password">Password</label>
+                    <span class="errore"></span>
+                </div> <!--input-box-->
+
+                <div class="remember-forgot">
+                <label for="">
+                    <input type="checkbox" name="" id="">ricordamelo
+                </label>
+                <a href="#">Password dimenticata?</a>
+                </div><!--remember-forgot-->
+                <button  type="submit" class="btn">Accedi</button>
+                <div class="login-register">
+                    <p>Non sei registrato?
+                        <a href="#" class="register-link">Registrati</a>
+                    </p>
+                </div><!--login-register-->
+            </form>
+        </div> <!--form-box login-->
+   
+
+
+<!---ZONA REGISTRAZIONE-->
+    <div class="form-box register">
+        <h2>Registrazione</h2>
+
+        <form action="#" method="post">
+            
+            <div class="input-box">
+                <span class="icon">
+                    <ion-icon name="mail"></ion-icon><!--immagine lettera-->
+                </span>
+                <input type="text" id="mail">
+                <label for="email">Email</label>
+                <span class="errore"></span>
+                </div> <!--input-box-->
+    
+            <div class="input-box">
+            <span class="icon">
+                <ion-icon name="person"></ion-icon><!--immagine utente-->
+            </span>
+            <input type="text" id="nome">
+            <label for="">Nome Utente</label>
+            <span class="errore"></span>
+            </div> <!--input-box-->
+
+            <div class="input-box">
+                <span class="icon">
+                    <ion-icon name="lock-closed"></ion-icon> <!--immagine lucchetto-->
+                </span>
+                <input type="password" id="pass">
+                <label for="password">Password</label>
+                <span class="errore"></span>
+            </div> <!--input-box-->
+
+            <div class="remember-forgot">
+            <label for="">
+                <input type="checkbox" name="" id="">Accetto i termini & le condizioni sulla privacy
+            </label>
+            
+            </div><!--remember-forgot-->
+            <button  type="submit" class="btn">Registra</button>
+            <div class="login-register">
+                <p>Hai gia un account?
+                    <a href="#" class="login-link">Accedi</a>
+                </p>
+            </div><!--login-register-->
+        </form>
+    </div> <!--form-box login-->
+
+
+</div> <!--wrapper-->
+
+
+
+    
+</body>
+</html>
